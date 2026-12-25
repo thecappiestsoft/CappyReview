@@ -1,4 +1,4 @@
-/* KapiReview – planowanie powtórek dla klasy (uproszczone SM-2). Bez ekranu, działa też w Node. */
+/* CappyReview – planowanie powtórek dla klasy (uproszczone SM-2). Bez ekranu, działa też w Node. */
 (function (g) {
   'use strict';
   const R = g.POW = {}, MS = 864e5, n = d => { const [r, m, x] = d.split('-').map(Number); return Math.round(Date.UTC(r, m - 1, x) / MS); }, s = k => new Date(k * MS).toISOString().slice(0, 10);
