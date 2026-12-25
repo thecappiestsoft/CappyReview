@@ -1,5 +1,7 @@
 # CappyReview – powtórki dla całej klasy
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyReview na CappySoft.pl](https://cappysoft.pl/2026/12/25/cappyreview/)
+
 **Aplikacja: https://app.cappysoft.pl/CappyReview/**
 
 Narzędzie dla nauczyciela. Wybiera kilka pytań z dawnych tematów na początek lekcji i pilnuje, kiedy do każdego tematu wrócić.
