@@ -18,6 +18,7 @@ Błędy WCAG w axe przed i po poprawkach: 42 → 0. Liczone łącznie na wszystk
 - [x] Kontrast tekstu co najmniej 4,5 : 1 (1.4.3)
 - [x] Pytanie i odpowiedź na rzutniku, ocena i data powtórki ogłaszane przez aria-live (4.1.3)
 - [x] Historia ocen i siła pamięci mają opis tekstowy (1.1.1, 1.4.1)
+- [x] Obrazek w pytaniu ma pole „Opis obrazka”; czytnik podaje ten opis na liście i na rzutniku (1.1.1)
 - [x] Przyciski przy pytaniach mają w nazwie numer (2.4.6)
 - [x] „Mniej ruchu” w oknie „Dane i ustawienia” zatrzymuje animacje (2.2.2)
 - [x] Powiększenie 400% (320 px) bez przewijania strony w poziomie (1.4.10)
@@ -26,11 +27,11 @@ Błędy WCAG w axe przed i po poprawkach: 42 → 0. Liczone łącznie na wszystk
 
 ## Do zrobienia
 
-- [ ] Obrazek w pytaniu ma tylko ogólny opis „Obrazek do pytania”. Potrzebne jest pole na własny opis (1.1.1).
 - [ ] Test z NVDA i test ręczny klawiaturą.
 
 ## Znane ograniczenia
 
+- Opis obrazka wpisuje autor pytania. Bez niego czytnik mówi tylko „Obrazek do pytania”.
 - W planie przy dniu widać najwyżej cztery tematy i liczbę pozostałych. Wszystkie daty są w zakładce „Tematy”.
 
 ## Zgłaszanie problemów
