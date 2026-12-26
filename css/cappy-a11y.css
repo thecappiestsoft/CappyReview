@@ -37,3 +37,6 @@ main:focus { outline: none; } /* fokus programowy po zmianie ekranu */
 /* 1.4.3: minione dni w planie */
 .dz.min { opacity: .7; }
 .rz-t:focus { outline: none; } /* fokus programowy na slajdzie */
+
+/* 1.1.1: pole na opis obrazka */
+.opo { display: block; margin-top: .4rem; }
